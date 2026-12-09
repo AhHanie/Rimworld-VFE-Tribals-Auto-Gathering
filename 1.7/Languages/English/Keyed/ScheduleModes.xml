@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+    <!-- Right-click menu -->
+    <VFETribalsAutoGathering.MenuOff>Disable auto gathering</VFETribalsAutoGathering.MenuOff>
+    <VFETribalsAutoGathering.MenuDaily>Daily at a chosen hour...</VFETribalsAutoGathering.MenuDaily>
+    <VFETribalsAutoGathering.MenuTwiceDaily>Twice daily at chosen hours...</VFETribalsAutoGathering.MenuTwiceDaily>
+    <VFETribalsAutoGathering.MenuOffCooldown>As soon as the cooldown ends</VFETribalsAutoGathering.MenuOffCooldown>
+    <VFETribalsAutoGathering.MenuCurrent>current</VFETribalsAutoGathering.MenuCurrent>
+    <VFETribalsAutoGathering.MenuUnavailable>unavailable</VFETribalsAutoGathering.MenuUnavailable>
+    <VFETribalsAutoGathering.MenuTwiceDailyImpossible>The tribal gathering cooldown is {0}, which is longer than half a day, so two gatherings cannot fit into one day.</VFETribalsAutoGathering.MenuTwiceDailyImpossible>
+
+    <!-- Hour picker -->
+    <VFETribalsAutoGathering.DialogTitleDaily>Daily tribal gathering</VFETribalsAutoGathering.DialogTitleDaily>
+    <VFETribalsAutoGathering.DialogTitleTwiceDaily>Twice-daily tribal gathering</VFETribalsAutoGathering.DialogTitleTwiceDaily>
+    <VFETribalsAutoGathering.DialogCooldownInfo>Current tribal gathering cooldown: {0}</VFETribalsAutoGathering.DialogCooldownInfo>
+    <VFETribalsAutoGathering.DialogGatheringHour>Gathering hour:</VFETribalsAutoGathering.DialogGatheringHour>
+    <VFETribalsAutoGathering.DialogFirstGathering>First gathering hour:</VFETribalsAutoGathering.DialogFirstGathering>
+    <VFETribalsAutoGathering.DialogSecondGathering>Second gathering hour:</VFETribalsAutoGathering.DialogSecondGathering>
+    <VFETribalsAutoGathering.DialogTwiceDailyHint>Hours that are closer to the first gathering than the cooldown allows are greyed out. A gathering that cannot start at its time (cooldown, too few pawns) is skipped.</VFETribalsAutoGathering.DialogTwiceDailyHint>
+    <VFETribalsAutoGathering.DialogCooldownLongerThanDay>The cooldown is longer than a day, so some days will be skipped.</VFETribalsAutoGathering.DialogCooldownLongerThanDay>
+
+    <!-- Messages -->
+    <VFETribalsAutoGathering.ScheduledDaily>Tribal gathering is now scheduled daily at {0}.</VFETribalsAutoGathering.ScheduledDaily>
+    <VFETribalsAutoGathering.ScheduledTwiceDaily>Tribal gathering is now scheduled twice daily, at {0} and {1}.</VFETribalsAutoGathering.ScheduledTwiceDaily>
+    <VFETribalsAutoGathering.ScheduledOffCooldown>Tribal gathering will now begin as soon as its cooldown ends.</VFETribalsAutoGathering.ScheduledOffCooldown>
+
+    <!-- Gizmo tooltip and badge -->
+    <VFETribalsAutoGathering.TooltipEnabled>Auto gathering is enabled: {0}</VFETribalsAutoGathering.TooltipEnabled>
+    <VFETribalsAutoGathering.TooltipNextAttempt>Next attempt in {0}</VFETribalsAutoGathering.TooltipNextAttempt>
+    <VFETribalsAutoGathering.TooltipRightClickHint>Right-click to change the auto gathering schedule.</VFETribalsAutoGathering.TooltipRightClickHint>
+    <VFETribalsAutoGathering.ModeDailyDescription>daily at {0}</VFETribalsAutoGathering.ModeDailyDescription>
+    <VFETribalsAutoGathering.ModeTwiceDailyDescription>twice daily at {0} and {1}</VFETribalsAutoGathering.ModeTwiceDailyDescription>
+    <VFETribalsAutoGathering.ModeOffCooldownDescription>as soon as the cooldown ends</VFETribalsAutoGathering.ModeOffCooldownDescription>
+    <VFETribalsAutoGathering.BadgeOffCooldown>Auto</VFETribalsAutoGathering.BadgeOffCooldown>
+</LanguageData>

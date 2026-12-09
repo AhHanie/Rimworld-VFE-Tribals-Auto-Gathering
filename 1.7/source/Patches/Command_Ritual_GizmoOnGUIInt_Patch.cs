@@ -10,10 +10,10 @@ namespace VFE_Tribals_Auto_Gathering
     {
         // Infix on the base.GizmoOnGUIInt call: vanilla's ValidateDisabledState still runs on every
         // frame; only the base gizmo handling (and its own right-click handling) is skipped when the
-        // right click toggles the schedule.
+        // right click opens the schedule menu.
         [HarmonyPrefix]
         [HarmonyInfix(typeof(Command), "GizmoOnGUIInt", typeof(Rect), typeof(GizmoRenderParms))]
-        public static bool ToggleScheduleOnRightClick(Rect butRect, ref GizmoResult __result, [HarmonyOuter] Precept_Ritual ___ritual, [HarmonyOuter] TargetInfo ___targetInfo)
+        public static bool OpenScheduleMenuOnRightClick(Rect butRect, ref GizmoResult __result, [HarmonyOuter] Precept_Ritual ___ritual, [HarmonyOuter] TargetInfo ___targetInfo)
         {
             Event ev = Event.current;
             if (ev == null || ev.type != EventType.MouseDown || ev.button != 1 || !Mouse.IsOver(butRect))
@@ -26,7 +26,7 @@ namespace VFE_Tribals_Auto_Gathering
                 return true;
             }
 
-            Current.Game.GetComponent<AutoTribalGatheringGameComponent>().Toggle(___ritual, ___targetInfo);
+            ScheduleMenu.Open(___ritual, ___targetInfo);
             ev.Use();
             __result = new GizmoResult(GizmoState.Clear, null);
             return false;
