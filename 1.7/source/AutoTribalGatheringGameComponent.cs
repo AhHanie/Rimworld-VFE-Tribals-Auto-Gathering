@@ -190,10 +190,20 @@ namespace VFE_Tribals_Auto_Gathering
 
         public override void LoadedGame()
         {
-            if (HasValidSchedule())
+            // Saves from before schedule modes only stored a single daily slot.
+            if (scheduleMode == ScheduleMode.Off && scheduledRitual != null && scheduledLocalDayTick >= 0)
             {
-                ScheduleNextExecution(afterAttempt: false);
+                scheduleMode = ScheduleMode.DailyAtHour;
             }
+
+            // The saved gathering spot has been respawned on its map by this point.
+            if (!HasValidSchedule())
+            {
+                ClearSchedule();
+                return;
+            }
+
+            ScheduleNextExecution(afterAttempt: false);
         }
 
         public override void ExposeData()
@@ -206,20 +216,6 @@ namespace VFE_Tribals_Auto_Gathering
             Scribe_Values.Look(ref nextExecutionAbsTick, "nextExecutionAbsTick", -1L);
             Scribe_Values.Look(ref observedCooldownTicks, "observedCooldownTicks", -1);
             Scribe_Values.Look(ref observedAgainstDefCooldownTicks, "observedAgainstDefCooldownTicks", -1);
-
-            if (Scribe.mode == LoadSaveMode.PostLoadInit)
-            {
-                // Saves from before schedule modes only stored a single daily hour.
-                if (scheduleMode == ScheduleMode.Off && scheduledRitual != null && scheduledLocalDayTick >= 0)
-                {
-                    scheduleMode = ScheduleMode.DailyAtHour;
-                }
-
-                if (!HasValidSchedule())
-                {
-                    ClearSchedule();
-                }
-            }
         }
 
         private bool HasValidSchedule()
