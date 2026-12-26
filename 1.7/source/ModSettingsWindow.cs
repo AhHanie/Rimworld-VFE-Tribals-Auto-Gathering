@@ -30,6 +30,11 @@ namespace VFE_Tribals_Auto_Gathering
                 ref ModSettings.ExcludeSlaves,
                 "VFETribalsAutoGathering.ExcludeSlavesTooltip".Translate());
 
+            listing.CheckboxLabeled(
+                "VFETribalsAutoGathering.ShowStatusGizmoLabel".Translate(),
+                ref ModSettings.ShowAutoGatheringStatusGizmo,
+                "VFETribalsAutoGathering.ShowStatusGizmoTooltip".Translate());
+
             listing.End();
         }
     }

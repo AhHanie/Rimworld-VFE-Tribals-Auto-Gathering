@@ -45,6 +45,11 @@ namespace VFE_Tribals_Auto_Gathering
             return scheduleMode != ScheduleMode.Off && scheduledRitual == ritual && scheduledTarget == target;
         }
 
+        internal bool IsScheduledAt(TargetInfo target)
+        {
+            return scheduledRitual != null && IsScheduledFor(scheduledRitual, target);
+        }
+
         public bool TryGetSchedule(Precept_Ritual ritual, TargetInfo target, out ScheduleMode mode, out int dayTickA, out int dayTickB)
         {
             if (IsScheduledFor(ritual, target))

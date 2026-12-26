@@ -32,4 +32,11 @@
     <VFETribalsAutoGathering.ModeTwiceDailyDescription>twice daily at {0} and {1}</VFETribalsAutoGathering.ModeTwiceDailyDescription>
     <VFETribalsAutoGathering.ModeOffCooldownDescription>as soon as the cooldown ends</VFETribalsAutoGathering.ModeOffCooldownDescription>
     <VFETribalsAutoGathering.BadgeOffCooldown>Auto</VFETribalsAutoGathering.BadgeOffCooldown>
+
+    <!-- Auto-gathering status button -->
+    <VFETribalsAutoGathering.ShowStatusGizmoLabel>Show auto-gathering status button</VFETribalsAutoGathering.ShowStatusGizmoLabel>
+    <VFETribalsAutoGathering.ShowStatusGizmoTooltip>Show whether auto-gathering is scheduled at the selected gathering spot.</VFETribalsAutoGathering.ShowStatusGizmoTooltip>
+    <VFETribalsAutoGathering.StatusGizmoLabel>Auto gathering</VFETribalsAutoGathering.StatusGizmoLabel>
+    <VFETribalsAutoGathering.StatusGizmoOff>Auto gathering is off at this spot</VFETribalsAutoGathering.StatusGizmoOff>
+    <VFETribalsAutoGathering.StatusGizmoScheduleHint>Right-click the Tribal Gathering command to change the schedule.</VFETribalsAutoGathering.StatusGizmoScheduleHint>
 </LanguageData>
